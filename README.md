@@ -62,6 +62,8 @@ A diagram of how the files connect is in [project_information/PIPELINE_FUNCTIONA
 Python 3.11. The pinned versions in `requirements.txt` are those used to produce the saved results.
 
 ```powershell
+git clone https://github.com/gitmitesh/forecasting-emerging-topics.git
+cd forecasting-emerging-topics
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
@@ -123,7 +125,8 @@ If you use this code or data, please cite the paper:
 @article{singh2026forecasting,
   author  = {Singh, Mitesh},
   title   = {Forecasting Emerging Research Topics Using OpenAlex: A Temporal Benchmark of Machine Learning and Bibliometric Growth Indicators},
-  year    = {2026}
+  year    = {2026},
+  note    = {Code and data: https://github.com/gitmitesh/forecasting-emerging-topics}
 }
 ```
 
