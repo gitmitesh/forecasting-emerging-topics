@@ -1,5 +1,7 @@
 # Forecasting Emerging Research Topics Using OpenAlex
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25809641.svg)](https://doi.org/10.5281/zenodo.25809641)
+
 Code, data and results for the study *Forecasting Emerging Research Topics Using OpenAlex: A Temporal Benchmark of Machine Learning and Bibliometric Growth Indicators*.
 
 The study asks whether the research topics that will grow fastest over the next two years can be identified from information available today, and whether a learned model does this better than simple growth rules. It uses exact yearly paper counts from OpenAlex for 1,526 Physical Sciences topics (2000-2025).
@@ -150,6 +152,7 @@ If you use this code or data, please cite the repository:
   author = {Singh, Mitesh},
   title  = {Forecasting Emerging Research Topics Using OpenAlex: Code, Data and Results},
   year   = {2026},
+  doi    = {10.5281/zenodo.25809641},
   url    = {https://github.com/gitmitesh/forecasting-emerging-topics}
 }
 ```
