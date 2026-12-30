@@ -19,7 +19,7 @@ A topic is labeled emerging if its growth over the next two years is in the top 
 ## Repository layout
 
 ```text
-Step-1-GetTopics-FromTopicsAPI.py      topic list from the OpenAlex Topics endpoint
+Step-1-FetchTopics.py                  topic list from the OpenAlex Topics endpoint
 Step-2a-FetchPapers-Sampled.py         optional sampled download (columns not used in the models)
 Step-2b-FetchPapers-Papercount.py      exact yearly paper counts per topic
 Step-2c-Build-Dataset.py               builds the topic-year table (run twice, see below)
@@ -123,7 +123,7 @@ $env:OPENALEX_API_KEY = "your-key"
 export OPENALEX_API_KEY="your-key"
 ```
 
-1. `python Step-1-GetTopics-FromTopicsAPI.py`
+1. `python Step-1-FetchTopics.py`
 2. `python Step-2b-FetchPapers-Papercount.py`
 3. `python Step-2c-Build-Dataset.py` (first run, creates the topic list used by Step 2d)
 4. `python Step-2d-FetchPapers-Othercounts.py`
