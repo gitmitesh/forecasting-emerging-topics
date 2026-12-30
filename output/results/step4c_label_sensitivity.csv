@@ -1,0 +1,361 @@
+variant,cutoff,method,AP
+"baseline (10%, floor 0.20, 2y, 100 papers)",2019,growth_1y,0.6364730379749546
+"baseline (10%, floor 0.20, 2y, 100 papers)",2019,growth_2y,0.7250113894163291
+"baseline (10%, floor 0.20, 2y, 100 papers)",2019,growth_5y,0.6854737482644276
+"baseline (10%, floor 0.20, 2y, 100 papers)",2019,logreg,0.6469526529059468
+"baseline (10%, floor 0.20, 2y, 100 papers)",2019,xgboost,0.6628513218728912
+"baseline (10%, floor 0.20, 2y, 100 papers)",2019,random,0.1001977587343441
+"baseline (10%, floor 0.20, 2y, 100 papers)",2019,_n_test,1517.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2019,_n_pos,152.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2020,growth_1y,0.48128763338952074
+"baseline (10%, floor 0.20, 2y, 100 papers)",2020,growth_2y,0.589583423936162
+"baseline (10%, floor 0.20, 2y, 100 papers)",2020,growth_5y,0.5658955203129676
+"baseline (10%, floor 0.20, 2y, 100 papers)",2020,logreg,0.5171929963742158
+"baseline (10%, floor 0.20, 2y, 100 papers)",2020,xgboost,0.6182650941525208
+"baseline (10%, floor 0.20, 2y, 100 papers)",2020,random,0.05932762030323006
+"baseline (10%, floor 0.20, 2y, 100 papers)",2020,_n_test,1517.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2020,_n_pos,90.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2021,growth_1y,0.5058604750793131
+"baseline (10%, floor 0.20, 2y, 100 papers)",2021,growth_2y,0.4820160878452691
+"baseline (10%, floor 0.20, 2y, 100 papers)",2021,growth_5y,0.5607015017806043
+"baseline (10%, floor 0.20, 2y, 100 papers)",2021,logreg,0.5641920558507643
+"baseline (10%, floor 0.20, 2y, 100 papers)",2021,xgboost,0.7073560389367515
+"baseline (10%, floor 0.20, 2y, 100 papers)",2021,random,0.05669083717864205
+"baseline (10%, floor 0.20, 2y, 100 papers)",2021,_n_test,1517.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2021,_n_pos,86.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2022,growth_1y,0.5018296113507236
+"baseline (10%, floor 0.20, 2y, 100 papers)",2022,growth_2y,0.514751151060507
+"baseline (10%, floor 0.20, 2y, 100 papers)",2022,growth_5y,0.5403760256694765
+"baseline (10%, floor 0.20, 2y, 100 papers)",2022,logreg,0.5029795324019724
+"baseline (10%, floor 0.20, 2y, 100 papers)",2022,xgboost,0.6075586081229888
+"baseline (10%, floor 0.20, 2y, 100 papers)",2022,random,0.1001977587343441
+"baseline (10%, floor 0.20, 2y, 100 papers)",2022,_n_test,1517.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2022,_n_pos,152.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2023,growth_1y,0.5051152373045206
+"baseline (10%, floor 0.20, 2y, 100 papers)",2023,growth_2y,0.43471325001890004
+"baseline (10%, floor 0.20, 2y, 100 papers)",2023,growth_5y,0.4703444091868602
+"baseline (10%, floor 0.20, 2y, 100 papers)",2023,logreg,0.5204459593412174
+"baseline (10%, floor 0.20, 2y, 100 papers)",2023,xgboost,0.6202738678861169
+"baseline (10%, floor 0.20, 2y, 100 papers)",2023,random,0.10013175230566534
+"baseline (10%, floor 0.20, 2y, 100 papers)",2023,_n_test,1518.0
+"baseline (10%, floor 0.20, 2y, 100 papers)",2023,_n_pos,152.0
+top share 5%,2019,growth_1y,0.623028426089041
+top share 5%,2019,growth_2y,0.6564108287723083
+top share 5%,2019,growth_5y,0.5880496002593488
+top share 5%,2019,logreg,0.6675597986324683
+top share 5%,2019,xgboost,0.6401663294240146
+top share 5%,2019,random,0.05009887936717205
+top share 5%,2019,_n_test,1517.0
+top share 5%,2019,_n_pos,76.0
+top share 5%,2020,growth_1y,0.46998194051039266
+top share 5%,2020,growth_2y,0.5696181204958555
+top share 5%,2020,growth_5y,0.5575792286644815
+top share 5%,2020,logreg,0.49247551675758394
+top share 5%,2020,xgboost,0.607468563798977
+top share 5%,2020,random,0.05009887936717205
+top share 5%,2020,_n_test,1517.0
+top share 5%,2020,_n_pos,76.0
+top share 5%,2021,growth_1y,0.5071344498972336
+top share 5%,2021,growth_2y,0.4723593273292497
+top share 5%,2021,growth_5y,0.5469925182701992
+top share 5%,2021,logreg,0.46577169472579244
+top share 5%,2021,xgboost,0.6780713121283054
+top share 5%,2021,random,0.05009887936717205
+top share 5%,2021,_n_test,1517.0
+top share 5%,2021,_n_pos,76.0
+top share 5%,2022,growth_1y,0.4421584030301662
+top share 5%,2022,growth_2y,0.5006901670918616
+top share 5%,2022,growth_5y,0.4937545685715597
+top share 5%,2022,logreg,0.3537765117987181
+top share 5%,2022,xgboost,0.6098872130284867
+top share 5%,2022,random,0.05009887936717205
+top share 5%,2022,_n_test,1517.0
+top share 5%,2022,_n_pos,76.0
+top share 5%,2023,growth_1y,0.4957175911371793
+top share 5%,2023,growth_2y,0.3617560796571271
+top share 5%,2023,growth_5y,0.37224893260816205
+top share 5%,2023,logreg,0.4505207274033711
+top share 5%,2023,xgboost,0.5073876844517198
+top share 5%,2023,random,0.05006587615283267
+top share 5%,2023,_n_test,1518.0
+top share 5%,2023,_n_pos,76.0
+top share 20%,2019,growth_1y,0.6258426799390564
+top share 20%,2019,growth_2y,0.7207991712062014
+top share 20%,2019,growth_5y,0.6901304499784475
+top share 20%,2019,logreg,0.6347568002441125
+top share 20%,2019,xgboost,0.6500030933155164
+top share 20%,2019,random,0.10876730388925511
+top share 20%,2019,_n_test,1517.0
+top share 20%,2019,_n_pos,165.0
+top share 20%,2020,growth_1y,0.48128763338952074
+top share 20%,2020,growth_2y,0.589583423936162
+top share 20%,2020,growth_5y,0.5658955203129676
+top share 20%,2020,logreg,0.49478986723069845
+top share 20%,2020,xgboost,0.5909374324302127
+top share 20%,2020,random,0.05932762030323006
+top share 20%,2020,_n_test,1517.0
+top share 20%,2020,_n_pos,90.0
+top share 20%,2021,growth_1y,0.5058604750793131
+top share 20%,2021,growth_2y,0.4820160878452691
+top share 20%,2021,growth_5y,0.5607015017806043
+top share 20%,2021,logreg,0.6962817070209679
+top share 20%,2021,xgboost,0.6879544912898475
+top share 20%,2021,random,0.05669083717864205
+top share 20%,2021,_n_test,1517.0
+top share 20%,2021,_n_pos,86.0
+top share 20%,2022,growth_1y,0.5340693382928747
+top share 20%,2022,growth_2y,0.5471914408654261
+top share 20%,2022,growth_5y,0.5994429388237495
+top share 20%,2022,logreg,0.5779355771133018
+top share 20%,2022,xgboost,0.6709638220665458
+top share 20%,2022,random,0.16084377059986815
+top share 20%,2022,_n_test,1517.0
+top share 20%,2022,_n_pos,244.0
+top share 20%,2023,growth_1y,0.590833407893201
+top share 20%,2023,growth_2y,0.5335062866325228
+top share 20%,2023,growth_5y,0.5742989728262545
+top share 20%,2023,logreg,0.6275331116340431
+top share 20%,2023,xgboost,0.7107414907830769
+top share 20%,2023,random,0.2002635046113307
+top share 20%,2023,_n_test,1518.0
+top share 20%,2023,_n_pos,304.0
+growth floor 0.10,2019,growth_1y,0.6364730379749546
+growth floor 0.10,2019,growth_2y,0.7250113894163291
+growth floor 0.10,2019,growth_5y,0.6854737482644276
+growth floor 0.10,2019,logreg,0.6556404001542253
+growth floor 0.10,2019,xgboost,0.6934136477767697
+growth floor 0.10,2019,random,0.1001977587343441
+growth floor 0.10,2019,_n_test,1517.0
+growth floor 0.10,2019,_n_pos,152.0
+growth floor 0.10,2020,growth_1y,0.4964536453449147
+growth floor 0.10,2020,growth_2y,0.6458706498427081
+growth floor 0.10,2020,growth_5y,0.6163612192410611
+growth floor 0.10,2020,logreg,0.5725627158744889
+growth floor 0.10,2020,xgboost,0.6288807490036737
+growth floor 0.10,2020,random,0.1001977587343441
+growth floor 0.10,2020,_n_test,1517.0
+growth floor 0.10,2020,_n_pos,152.0
+growth floor 0.10,2021,growth_1y,0.6114125685543638
+growth floor 0.10,2021,growth_2y,0.5771378905879964
+growth floor 0.10,2021,growth_5y,0.6446414855726362
+growth floor 0.10,2021,logreg,0.6222801364920681
+growth floor 0.10,2021,xgboost,0.7841101514601134
+growth floor 0.10,2021,random,0.1001977587343441
+growth floor 0.10,2021,_n_test,1517.0
+growth floor 0.10,2021,_n_pos,152.0
+growth floor 0.10,2022,growth_1y,0.5018296113507236
+growth floor 0.10,2022,growth_2y,0.514751151060507
+growth floor 0.10,2022,growth_5y,0.5403760256694765
+growth floor 0.10,2022,logreg,0.48398693565839335
+growth floor 0.10,2022,xgboost,0.6158748874367442
+growth floor 0.10,2022,random,0.1001977587343441
+growth floor 0.10,2022,_n_test,1517.0
+growth floor 0.10,2022,_n_pos,152.0
+growth floor 0.10,2023,growth_1y,0.5051152373045206
+growth floor 0.10,2023,growth_2y,0.43471325001890004
+growth floor 0.10,2023,growth_5y,0.4703444091868602
+growth floor 0.10,2023,logreg,0.567147907158224
+growth floor 0.10,2023,xgboost,0.6093627768526457
+growth floor 0.10,2023,random,0.10013175230566534
+growth floor 0.10,2023,_n_test,1518.0
+growth floor 0.10,2023,_n_pos,152.0
+growth floor 0.30,2019,growth_1y,0.62653780988918
+growth floor 0.30,2019,growth_2y,0.6637039119695837
+growth floor 0.30,2019,growth_5y,0.6093909726262786
+growth floor 0.30,2019,logreg,0.6255992989147925
+growth floor 0.30,2019,xgboost,0.6480933404414059
+growth floor 0.30,2019,random,0.06262359920896507
+growth floor 0.30,2019,_n_test,1517.0
+growth floor 0.30,2019,_n_pos,95.0
+growth floor 0.30,2020,growth_1y,0.43957684676225645
+growth floor 0.30,2020,growth_2y,0.5056374827556278
+growth floor 0.30,2020,growth_5y,0.4760532113391001
+growth floor 0.30,2020,logreg,0.4288995878383942
+growth floor 0.30,2020,xgboost,0.5083529872557009
+growth floor 0.30,2020,random,0.02966381015161503
+growth floor 0.30,2020,_n_test,1517.0
+growth floor 0.30,2020,_n_pos,45.0
+growth floor 0.30,2021,growth_1y,0.5168939498999776
+growth floor 0.30,2021,growth_2y,0.3888479436559967
+growth floor 0.30,2021,growth_5y,0.4375657471249085
+growth floor 0.30,2021,logreg,0.5749091319767428
+growth floor 0.30,2021,xgboost,0.6143633362959791
+growth floor 0.30,2021,random,0.03032300593276203
+growth floor 0.30,2021,_n_test,1517.0
+growth floor 0.30,2021,_n_pos,46.0
+growth floor 0.30,2022,growth_1y,0.49383992429628926
+growth floor 0.30,2022,growth_2y,0.5330067200260921
+growth floor 0.30,2022,growth_5y,0.5489333567762692
+growth floor 0.30,2022,logreg,0.4728900856028265
+growth floor 0.30,2022,xgboost,0.5803657472557611
+growth floor 0.30,2022,random,0.07976268951878708
+growth floor 0.30,2022,_n_test,1517.0
+growth floor 0.30,2022,_n_pos,121.0
+growth floor 0.30,2023,growth_1y,0.5051152373045206
+growth floor 0.30,2023,growth_2y,0.43471325001890004
+growth floor 0.30,2023,growth_5y,0.4703444091868602
+growth floor 0.30,2023,logreg,0.4647870589481237
+growth floor 0.30,2023,xgboost,0.5890994160999455
+growth floor 0.30,2023,random,0.10013175230566534
+growth floor 0.30,2023,_n_test,1518.0
+growth floor 0.30,2023,_n_pos,152.0
+eligibility 50 papers,2019,growth_1y,0.6286929155932324
+eligibility 50 papers,2019,growth_2y,0.7266550835151546
+eligibility 50 papers,2019,growth_5y,0.6912919639520757
+eligibility 50 papers,2019,logreg,0.6513339455901784
+eligibility 50 papers,2019,xgboost,0.6564313744390835
+eligibility 50 papers,2019,random,0.1
+eligibility 50 papers,2019,_n_test,1520.0
+eligibility 50 papers,2019,_n_pos,152.0
+eligibility 50 papers,2020,growth_1y,0.47665619396366793
+eligibility 50 papers,2020,growth_2y,0.5837884797396324
+eligibility 50 papers,2020,growth_5y,0.5602318816829486
+eligibility 50 papers,2020,logreg,0.5142690533033297
+eligibility 50 papers,2020,xgboost,0.5827058438659963
+eligibility 50 papers,2020,random,0.05986842105263158
+eligibility 50 papers,2020,_n_test,1520.0
+eligibility 50 papers,2020,_n_pos,91.0
+eligibility 50 papers,2021,growth_1y,0.5152556342482452
+eligibility 50 papers,2021,growth_2y,0.4765550554582494
+eligibility 50 papers,2021,growth_5y,0.556394109832834
+eligibility 50 papers,2021,logreg,0.5583068297533134
+eligibility 50 papers,2021,xgboost,0.6663448145677897
+eligibility 50 papers,2021,random,0.05789473684210526
+eligibility 50 papers,2021,_n_test,1520.0
+eligibility 50 papers,2021,_n_pos,88.0
+eligibility 50 papers,2022,growth_1y,0.4914013608274721
+eligibility 50 papers,2022,growth_2y,0.5219530059931775
+eligibility 50 papers,2022,growth_5y,0.5403689887874429
+eligibility 50 papers,2022,logreg,0.4972376840141317
+eligibility 50 papers,2022,xgboost,0.6011927202586387
+eligibility 50 papers,2022,random,0.1
+eligibility 50 papers,2022,_n_test,1520.0
+eligibility 50 papers,2022,_n_pos,152.0
+eligibility 50 papers,2023,growth_1y,0.4947346804614111
+eligibility 50 papers,2023,growth_2y,0.43236443166857186
+eligibility 50 papers,2023,growth_5y,0.4682514062701172
+eligibility 50 papers,2023,logreg,0.5032407658706324
+eligibility 50 papers,2023,xgboost,0.6121402972889327
+eligibility 50 papers,2023,random,0.10006583278472679
+eligibility 50 papers,2023,_n_test,1519.0
+eligibility 50 papers,2023,_n_pos,152.0
+eligibility 200 papers,2019,growth_1y,0.6382747299492975
+eligibility 200 papers,2019,growth_2y,0.7228778048500062
+eligibility 200 papers,2019,growth_5y,0.6892857895076093
+eligibility 200 papers,2019,logreg,0.6348216146948766
+eligibility 200 papers,2019,xgboost,0.6629989720326653
+eligibility 200 papers,2019,random,0.1
+eligibility 200 papers,2019,_n_test,1510.0
+eligibility 200 papers,2019,_n_pos,151.0
+eligibility 200 papers,2020,growth_1y,0.48799668414170166
+eligibility 200 papers,2020,growth_2y,0.5904068206445541
+eligibility 200 papers,2020,growth_5y,0.5673712146132124
+eligibility 200 papers,2020,logreg,0.5238944981271216
+eligibility 200 papers,2020,xgboost,0.6053965043796175
+eligibility 200 papers,2020,random,0.05952380952380952
+eligibility 200 papers,2020,_n_test,1512.0
+eligibility 200 papers,2020,_n_pos,90.0
+eligibility 200 papers,2021,growth_1y,0.5061139226800067
+eligibility 200 papers,2021,growth_2y,0.4820629051356591
+eligibility 200 papers,2021,growth_5y,0.560843087892859
+eligibility 200 papers,2021,logreg,0.5611616043773943
+eligibility 200 papers,2021,xgboost,0.671988554271173
+eligibility 200 papers,2021,random,0.05695364238410596
+eligibility 200 papers,2021,_n_test,1510.0
+eligibility 200 papers,2021,_n_pos,86.0
+eligibility 200 papers,2022,growth_1y,0.5169717648987426
+eligibility 200 papers,2022,growth_2y,0.5213201931456474
+eligibility 200 papers,2022,growth_5y,0.5505251679458332
+eligibility 200 papers,2022,logreg,0.50609508379783
+eligibility 200 papers,2022,xgboost,0.6158876157639199
+eligibility 200 papers,2022,random,0.10006626905235255
+eligibility 200 papers,2022,_n_test,1509.0
+eligibility 200 papers,2022,_n_pos,151.0
+eligibility 200 papers,2023,growth_1y,0.5063663814929251
+eligibility 200 papers,2023,growth_2y,0.4326456389429586
+eligibility 200 papers,2023,growth_5y,0.46643989107884243
+eligibility 200 papers,2023,logreg,0.5152697801006428
+eligibility 200 papers,2023,xgboost,0.6153716214694736
+eligibility 200 papers,2023,random,0.10059563203176704
+eligibility 200 papers,2023,_n_test,1511.0
+eligibility 200 papers,2023,_n_pos,152.0
+horizon 1 year,2018,growth_1y,0.6281012718005335
+horizon 1 year,2018,growth_2y,0.5989786431608177
+horizon 1 year,2018,growth_5y,0.5762551902205243
+horizon 1 year,2018,logreg,0.6440641090145406
+horizon 1 year,2018,xgboost,0.6408866065645318
+horizon 1 year,2018,random,0.10026385224274406
+horizon 1 year,2018,_n_test,1516.0
+horizon 1 year,2018,_n_pos,152.0
+horizon 1 year,2019,growth_1y,0.6067146950084359
+horizon 1 year,2019,growth_2y,0.6394870224776946
+horizon 1 year,2019,growth_5y,0.5982595294312839
+horizon 1 year,2019,logreg,0.6247487100029295
+horizon 1 year,2019,xgboost,0.6545101052159937
+horizon 1 year,2019,random,0.1001977587343441
+horizon 1 year,2019,_n_test,1517.0
+horizon 1 year,2019,_n_pos,152.0
+horizon 1 year,2020,growth_1y,0.5358694336806047
+horizon 1 year,2020,growth_2y,0.6250719286708234
+horizon 1 year,2020,growth_5y,0.6000923043234173
+horizon 1 year,2020,logreg,0.5221236441866038
+horizon 1 year,2020,xgboost,0.6676351368662442
+horizon 1 year,2020,random,0.03955174686882004
+horizon 1 year,2020,_n_test,1517.0
+horizon 1 year,2020,_n_pos,60.0
+horizon 1 year,2021,growth_1y,0.5384996734235242
+horizon 1 year,2021,growth_2y,0.3627825739281697
+horizon 1 year,2021,growth_5y,0.39983937875964604
+horizon 1 year,2021,logreg,0.5165601490098173
+horizon 1 year,2021,xgboost,0.6288083182709255
+horizon 1 year,2021,random,0.025708635464733027
+horizon 1 year,2021,_n_test,1517.0
+horizon 1 year,2021,_n_pos,39.0
+horizon 1 year,2022,growth_1y,0.4591751074986512
+horizon 1 year,2022,growth_2y,0.4478490694063716
+horizon 1 year,2022,growth_5y,0.47631128273503553
+horizon 1 year,2022,logreg,0.4668806258342284
+horizon 1 year,2022,xgboost,0.5367150078128721
+horizon 1 year,2022,random,0.08371786420566908
+horizon 1 year,2022,_n_test,1517.0
+horizon 1 year,2022,_n_pos,127.0
+horizon 1 year,2023,growth_1y,0.5288234265833854
+horizon 1 year,2023,growth_2y,0.46383892795194986
+horizon 1 year,2023,growth_5y,0.48918837273987137
+horizon 1 year,2023,logreg,0.48014382605730455
+horizon 1 year,2023,xgboost,0.66735251669046
+horizon 1 year,2023,random,0.10013175230566534
+horizon 1 year,2023,_n_test,1518.0
+horizon 1 year,2023,_n_pos,152.0
+horizon 1 year,2024,growth_1y,0.5436152690192569
+horizon 1 year,2024,growth_2y,0.5100253664910807
+horizon 1 year,2024,growth_5y,0.41755686235950196
+horizon 1 year,2024,logreg,0.48459002656132116
+horizon 1 year,2024,xgboost,0.6239404148983786
+horizon 1 year,2024,random,0.1001977587343441
+horizon 1 year,2024,_n_test,1517.0
+horizon 1 year,2024,_n_pos,152.0
+horizon 3 years,2020,growth_1y,0.48076289924277266
+horizon 3 years,2020,growth_2y,0.6402874517383558
+horizon 3 years,2020,growth_5y,0.6328447187117778
+horizon 3 years,2020,logreg,0.5876096807269914
+horizon 3 years,2020,xgboost,0.6546865238105763
+horizon 3 years,2020,random,0.08569545154911008
+horizon 3 years,2020,_n_test,1517.0
+horizon 3 years,2020,_n_pos,130.0
+horizon 3 years,2021,growth_1y,0.6019824937832629
+horizon 3 years,2021,growth_2y,0.578435556170542
+horizon 3 years,2021,growth_5y,0.6549815792943356
+horizon 3 years,2021,logreg,0.5855872158495556
+horizon 3 years,2021,xgboost,0.7804826382321539
+horizon 3 years,2021,random,0.1001977587343441
+horizon 3 years,2021,_n_test,1517.0
+horizon 3 years,2021,_n_pos,152.0
+horizon 3 years,2022,growth_1y,0.4355202481739191
+horizon 3 years,2022,growth_2y,0.5084608518481218
+horizon 3 years,2022,growth_5y,0.5418695644832976
+horizon 3 years,2022,logreg,0.4789233368708422
+horizon 3 years,2022,xgboost,0.5969460031311528
+horizon 3 years,2022,random,0.1001977587343441
+horizon 3 years,2022,_n_test,1517.0
+horizon 3 years,2022,_n_pos,152.0

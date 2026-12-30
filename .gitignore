@@ -1,0 +1,35 @@
+# Python environment and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local archive of earlier versions and unused files
+bak/
+
+# Secrets and local settings (the retrieval scripts read OPENALEX_EMAIL from the environment)
+.env
+.env.*
+*.key
+*.pem
+
+# Temporary and progress files written by the retrieval scripts
+output/step2_progress.json
+output/time_series_features_temp.csv
+output/results_counts_only/step4_feature_importance.csv
+output/results_counts_only/step4_final_test_ap_ci.csv
+output/results_counts_only/step4_final_test_predictions.csv
+
+# Generated documents (the paper is built outside this folder)
+*.docx
+*.pdf
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
