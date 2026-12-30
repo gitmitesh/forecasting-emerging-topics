@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it."
+title: "Forecasting Emerging Research Topics Using OpenAlex"
+type: software
+authors:
+  - given-names: Mitesh
+    family-names: Singh
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0008-6042-9059"
+repository-code: "https://github.com/gitmitesh/forecasting-emerging-topics"
+license: MIT
+date-released: 2026-12-29
+keywords:
+  - bibliometrics
+  - scientometrics
+  - machine learning
+  - time-series forecasting
+  - OpenAlex
+  - emerging research topics
+  - XGBoost

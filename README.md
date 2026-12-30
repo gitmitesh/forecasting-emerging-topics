@@ -61,11 +61,25 @@ A diagram of how the files connect is in [project_information/PIPELINE_FUNCTIONA
 
 Python 3.11. The pinned versions in `requirements.txt` are those used to produce the saved results.
 
-```powershell
+```text
 git clone https://github.com/gitmitesh/forecasting-emerging-topics.git
 cd forecasting-emerging-topics
 python -m venv .venv
+```
+
+Activate the environment:
+
+```text
+# Windows (PowerShell)
 .venv\Scripts\activate
+
+# macOS / Linux
+source .venv/bin/activate
+```
+
+Then install the packages:
+
+```text
 pip install -r requirements.txt
 ```
 
@@ -93,7 +107,7 @@ Notes:
 
 - Steps 4b, 4c and 4d rebuild the baseline and stop with an error unless it matches the saved Step 4 values exactly.
 - Setting `USE_OA_COLLAB = False` in Steps 4 and 5 writes the paper-count-only results to `output/results_counts_only/`.
-- Random seeds are fixed at 42.
+- Random seed 42 is used for the evaluation, ablation, sensitivity and benchmark steps. The forward ranking (Step 6) averages XGBoost predictions across five fixed seeds: 42, 43, 44, 45 and 46.
 
 ### Rebuilding the data from OpenAlex
 
@@ -119,17 +133,19 @@ The code is released under the MIT License (see [LICENSE](LICENSE)). The data in
 
 ## Citation
 
-If you use this code or data, please cite the paper:
+If you use this code or data, please cite the repository:
 
 ```bibtex
-@article{singh2026forecasting,
-  author  = {Singh, Mitesh},
-  title   = {Forecasting Emerging Research Topics Using OpenAlex: A Temporal Benchmark of Machine Learning and Bibliometric Growth Indicators},
-  year    = {2026},
-  note    = {Code and data: https://github.com/gitmitesh/forecasting-emerging-topics}
+@misc{singh2026forecasting,
+  author = {Singh, Mitesh},
+  title  = {Forecasting Emerging Research Topics Using OpenAlex: Code, Data and Results},
+  year   = {2026},
+  url    = {https://github.com/gitmitesh/forecasting-emerging-topics}
 }
 ```
 
 ## Author
 
 Mitesh Singh, Data Scientist and Independent Researcher, Novi, Michigan, USA.
+- [ORCID](https://orcid.org/0009-0008-6042-9059)
+- [GitHub Profile](https://github.com/gitmitesh)
