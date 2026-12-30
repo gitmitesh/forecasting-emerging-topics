@@ -14,8 +14,8 @@ The picture shows the stages in order. The table below lists what each file read
 
 | File | Type | What it does | Reads | Writes |
 |---|---|---|---|---|
-| `Step-1-GetTopics-FromTopicsAPI.py` | Data collection | Fetches Physical Sciences topics from the OpenAlex Topics endpoint, keeping topics with at least 5,000 works | OpenAlex API | `output/topics_Physical_Sciences.csv` (1,543 topics) and topic JSON files |
-| `Step-2a-FetchPapers-Sampled.py` | Data collection | Downloads a sample of papers per topic and aggregates them by year. Source of the citation and author columns, which are biased and not used for modeling | Topic JSON files, OpenAlex API | `output/time_series_features_triple_sorting_complete.csv` |
+| `Step-1-GetTopics-FromTopicsAPI.py` | Data collection | Fetches Physical Sciences topics from the OpenAlex Topics endpoint, keeping topics with at least 5,000 works | OpenAlex API | `output/topics_Physical_Sciences.csv` (1,543 topics) and a JSON copy of the list |
+| `Step-2a-FetchPapers-Sampled.py` | Data collection | Downloads a sample of papers per topic and aggregates them by year. Source of the citation and author columns, which are biased and not used for modeling | `output/topics_Physical_Sciences.csv`, OpenAlex API | `output/time_series_features_triple_sorting_complete.csv` |
 | `Step-2b-FetchPapers-Papercount.py` | Data collection | Asks OpenAlex to count papers per topic and year (`group_by=publication_year`). Resumable | `output/topics_Physical_Sciences.csv`, OpenAlex API | `output/paper_counts_by_year.csv` |
 | `Step-2c-Build-Dataset.py` | Data cleaning | Run twice. First run puts exact paper counts into the dataset. Second run adds the exact open-access and collaboration counts and drops the 17 empty topics. No API calls | Sampled CSV, `paper_counts_by_year.csv`, `other_counts_by_year.csv` | `output/time_series_features_groupby.csv`, `output/excluded_topics_groupby.csv` |
 | `Step-2d-FetchPapers-Othercounts.py` | Data collection | Exact yearly open-access and international-collaboration counts per topic | Topic list from `time_series_features_groupby.csv`, OpenAlex API | `output/other_counts_by_year.csv` |

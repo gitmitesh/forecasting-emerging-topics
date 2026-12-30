@@ -1,11 +1,15 @@
 """
-STEP 2: Fetch Paper-Level Data and Build Time Series Features
+STEP 2a (optional): Fetch a Sample of Papers per Topic and Build Sampled Yearly Features
 
 This script:
-1. Loads topics from topics.json (or topics_test.json for testing)
-2. For each topic, fetches papers from OpenAlex (2000-2025) IN PARALLEL using TRIPLE-SORTING strategy
-3. Aggregates papers into yearly features
-4. Outputs time series dataset ready for forecasting
+1. Loads all topics from output/topics_Physical_Sciences.csv (Step 1)
+2. For each topic, fetches a sample of papers from OpenAlex (2000-2025) IN PARALLEL using TRIPLE-SORTING strategy
+3. Aggregates the sampled papers into yearly features
+4. Writes output/time_series_features_triple_sorting_complete.csv (one row per topic and year)
+
+The values come from a sample, so they are not exact counts. Step 2c replaces papers_count with the exact
+counts from Step 2b and adds the exact open-access and collaboration counts from Step 2d. The citation, author,
+institution and country columns remain sampled values and are not used in any model.
 
 PARALLEL PROCESSING:
 - Uses ThreadPoolExecutor to process multiple topics simultaneously
@@ -65,13 +69,12 @@ PROGRESS_FILE = f"{OUTPUT_DIR}/step2_progress.json"
 # Read from the environment so no personal address is stored in the source (same as Steps 2b and 2d).
 OPENALEX_EMAIL = os.environ.get("OPENALEX_EMAIL")
 
-# Input file - change this for each batch
-INPUT_FILE = "output/topics_Physical_Sciences_First.json"  # First batch (599 topics)
-# INPUT_FILE = "output/topics_Physical_Sciences_Second.json"  # Second batch (944 topics)
+# Input: the topic list written by Step 1 (all topics are processed in one run)
+INPUT_FILE = "output/topics_Physical_Sciences.csv"
 
-# CSV files - change EXISTING_CSV to match your INPUT_FILE batch
-EXISTING_CSV = f"{OUTPUT_DIR}/time_series_features_first.csv"  # For first batch
-# EXISTING_CSV = f"{OUTPUT_DIR}/time_series_features_second.csv"  # For second batch
+# Result file. Read at the start (topics already downloaded are skipped) and updated at the end.
+# Step 2c reads this file.
+EXISTING_CSV = f"{OUTPUT_DIR}/time_series_features_triple_sorting_complete.csv"
 
 # Temporary output file (will be merged into EXISTING_CSV at the end)
 OUTPUT_FILE = f"{OUTPUT_DIR}/time_series_features_temp.csv"
@@ -92,7 +95,7 @@ MAX_WORKERS = 10  # Number of parallel workers (topics processed simultaneously)
                   # Estimated time: ~5-6 hours for 1,543 topics (doubled data collection)
 
 # Testing/limiting parameter
-MAX_TOPICS_TO_PROCESS = 50  # Set to a number (e.g., 2, 5, 10) for testing, or None for all topics
+MAX_TOPICS_TO_PROCESS = None  # Set to a number (e.g., 2, 5, 10) for testing, or None for all topics
                               # Example: MAX_TOPICS_TO_PROCESS = 3  (process only 3 topics)
 
 # Rate limiting (be nice to OpenAlex API)
@@ -200,6 +203,12 @@ def save_time_series_batch(time_series_data, mode='a'):
                 writer.writeheader()
             
             writer.writerows(time_series_data)
+
+def load_topics(path):
+    """Read the topic list (CSV from Step 1) as a list of dictionaries with the keys used below
+    (id, display_name, subfield_name, field_name)."""
+    return pd.read_csv(path).to_dict("records")
+
 
 def identify_topics_to_reprocess(existing_csv_path, all_topics):
     """Identify topics that have all-zero data and need reprocessing"""
@@ -633,8 +642,7 @@ def main():
     
     # Load topics from Step 1
     print(f"Loading topics from {INPUT_FILE}...")
-    with open(INPUT_FILE, 'r', encoding='utf-8') as f:
-        topics = json.load(f)
+    topics = load_topics(INPUT_FILE)
     
     print(f"Found {len(topics)} topics in input file")
     print()

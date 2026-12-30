@@ -55,7 +55,7 @@ A diagram of how the files connect is in [project_information/PIPELINE_FUNCTIONA
 | `results/` | All result tables (`step4_*` to `step6_*`), including the full forward ranking `step6_forward_ranking_2025.csv` |
 | `results_counts_only/` | Results with open-access and collaboration features removed, used for the ablation table |
 | `figures/` | Figures used in the paper |
-| `time_series_features_triple_sorting_complete.csv`, `topics_Physical_Sciences_First.json`, `topics_Physical_Sciences_Second.json` | Inputs for the optional sampled download (the two JSON files are the two topic batches, 599 and 944 topics) and for rebuilding the topic-year table from scratch |
+| `time_series_features_triple_sorting_complete.csv` | Sampled topic-year table from the optional Step 2a. Step 2c replaces its paper counts with the exact counts and adds the open-access and collaboration counts |
 
 ## Setup
 
@@ -119,7 +119,7 @@ The data steps need internet access and are limited by the daily OpenAlex reques
 4. `python Step-2d-FetchPapers-Othercounts.py`
 5. `python Step-2c-Build-Dataset.py` (second run, adds the open-access and collaboration counts)
 
-Step 2a is optional. Its columns (citations, authors, institutions, countries) come from a biased sample and are not used in any model.
+Step 2a is optional. Its columns (citations, authors, institutions, countries) come from a biased sample and are not used in any model. It reads `output/topics_Physical_Sciences.csv`, processes all topics in one run and can be resumed. Its result file is `output/time_series_features_triple_sorting_complete.csv`, which Step 2c reads.
 
 OpenAlex is not versioned, so a new retrieval will give somewhat different counts because of late indexing and taxonomy revisions. The files in `output/` are the data on which the reported results are based: topic list retrieved in April 2026, paper counts on 21-22 November 2026, and open-access and collaboration counts on 25 November 2026.
 

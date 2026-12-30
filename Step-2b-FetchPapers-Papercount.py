@@ -76,7 +76,7 @@ except ImportError:
 
 OPENALEX_BASE_URL = "https://api.openalex.org"
 OUTPUT_DIR = "output"
-TOPICS_FILE = f"{OUTPUT_DIR}/topics_Physical_Sciences.csv"  # 1,543 topics (First + Second batches)
+TOPICS_FILE = f"{OUTPUT_DIR}/topics_Physical_Sciences.csv"  # 1,543 topics from Step 1
 OUTPUT_FILE = f"{OUTPUT_DIR}/paper_counts_by_year.csv"
 
 START_YEAR = 2000
