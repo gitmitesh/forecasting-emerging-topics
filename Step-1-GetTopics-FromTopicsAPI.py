@@ -14,12 +14,18 @@ Configuration:
 import requests
 import json
 import csv
+import os
 import urllib3
 
 # Suppress SSL warnings
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 OPENALEX_BASE_URL = "https://api.openalex.org"
+
+# OpenAlex now requires a free API key to page past the first page of results (cursor paging).
+# Set it as an environment variable (never store it in the code). It is sent in a request header, not in the URL.
+OPENALEX_API_KEY = os.environ.get("OPENALEX_API_KEY")
+HEADERS = {"Authorization": f"Bearer {OPENALEX_API_KEY}"} if OPENALEX_API_KEY else {}
 OUTPUT_DIR = "output"
 
 # Minimum works threshold to filter topics
@@ -50,7 +56,7 @@ DOMAIN_NAMES = {
 def openalex_get(endpoint, params=None):
     """Fetch data from OpenAlex API"""
     url = f"{OPENALEX_BASE_URL}{endpoint}"
-    response = requests.get(url, params=params, verify=False)
+    response = requests.get(url, params=params, headers=HEADERS, verify=False)
     if response.status_code != 200:
         print(f"Error {response.status_code}: {response.text}")
     response.raise_for_status()

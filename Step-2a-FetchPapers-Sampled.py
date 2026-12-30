@@ -69,6 +69,11 @@ PROGRESS_FILE = f"{OUTPUT_DIR}/step2_progress.json"
 # Read from the environment so no personal address is stored in the source (same as Steps 2b and 2d).
 OPENALEX_EMAIL = os.environ.get("OPENALEX_EMAIL")
 
+# OpenAlex now requires a free API key to page past the first page of results (cursor paging).
+# Set it as an environment variable (never store it in the code). It is sent in a request header, not in the URL.
+OPENALEX_API_KEY = os.environ.get("OPENALEX_API_KEY")
+HEADERS = {"Authorization": f"Bearer {OPENALEX_API_KEY}"} if OPENALEX_API_KEY else {}
+
 # Input: the topic list written by Step 1 (all topics are processed in one run)
 INPUT_FILE = "output/topics_Physical_Sciences.csv"
 
@@ -136,7 +141,7 @@ def openalex_get(endpoint, params=None):
     with rate_limit_lock:
         time.sleep(REQUEST_DELAY)
     
-    response = requests.get(url, params=params, verify=False)
+    response = requests.get(url, params=params, headers=HEADERS, verify=False)
     
     # Check for budget exhaustion (429 with specific message)
     if response.status_code == 429:

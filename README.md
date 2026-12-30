@@ -113,6 +113,16 @@ Notes:
 
 The data steps need internet access and are limited by the daily OpenAlex request budget, which resets at midnight UTC. Steps 2b and 2d can be resumed. Set the optional environment variable `OPENALEX_EMAIL` to send a contact address with requests (the OpenAlex polite pool). No address is stored in the code.
 
+Steps 1 and 2a page through results with a cursor, which OpenAlex allows only with a free API key (copy yours from <https://openalex.org/settings/api-key>). Set it as an environment variable before running them. The key is sent in a request header and is never stored in the code or written to the output files. Do not commit it.
+
+```text
+# Windows (PowerShell)
+$env:OPENALEX_API_KEY = "your-key"
+
+# macOS / Linux
+export OPENALEX_API_KEY="your-key"
+```
+
 1. `python Step-1-GetTopics-FromTopicsAPI.py`
 2. `python Step-2b-FetchPapers-Papercount.py`
 3. `python Step-2c-Build-Dataset.py` (first run, creates the topic list used by Step 2d)
